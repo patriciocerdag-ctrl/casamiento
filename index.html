@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cata &amp; Pato · Invitación</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Pinyon+Script&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: tierna, elegante, mucho aire.
+   IDEA: una tarjeta de invitación impresa en papel grueso, que se va desplegando.
+   PICTURE: guirnalda de flores y eucalipto arriba y abajo, con la ilustración de los novios.
+   COLOUR and TYPE: marfil, eucalipto, rosa empolvado, toque dorado; Pinyon Script para nombres, Cormorant para títulos, Jost para texto.
+   LAYOUT: una columna centrada de 560px, secciones separadas por líneas finas. */
+:root{color-scheme:light dark;--bg:light-dark(#fbf8f3,#18201c);--card:light-dark(#ffffff,#212b26);--ink:light-dark(#2f3a34,#ece6dc);--soft:light-dark(#6b7770,#b5bdb6);--euc:light-dark(#5f7a6a,#9bb9a6);--rose:light-dark(#e3b2a6,#c98f84);--gold:light-dark(#a8844c,#d4b47e);--line:light-dark(#e6ded2,#34413a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16.5px/1.65 Jost,system-ui,sans-serif;overflow-x:clip;text-align:center}
+h2{font:600 clamp(28px,6vw,36px)/1.1 "Cormorant Garamond",Georgia,serif;margin:0 0 12px;text-wrap:balance}
+.wrap{max-width:560px;margin:0 auto;padding:0 22px}
+.sec{padding:44px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 26px;border-radius:999px;border:1px solid var(--euc);background:transparent;color:var(--euc);font:500 15px Jost,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:var(--euc);color:var(--card)}
+.btn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.rv{animation:up .9s ease both}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;padding-bottom:30px;border-bottom:1px solid var(--line)}
+.garland{display:block;width:100%;height:clamp(150px,32vw,220px)}
+.what{font:italic 400 clamp(26px,6vw,32px) "Cormorant Garamond",serif;color:var(--gold);margin:0}
+.art{display:block;width:min(340px,82%);height:auto;margin:14px auto 0;border-radius:18px}
+:root[data-theme=dark] .art{background:#fbf8f3;padding:10px}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .art{background:#fbf8f3;padding:10px}}
+.names{font:400 clamp(56px,15vw,84px)/1.05 "Pinyon Script",cursive;color:var(--euc);margin:8px 0 6px;white-space:nowrap}
+.msg{font-size:17px;color:var(--soft);margin:0 auto;max-width:30em;text-wrap:balance}
+.date{display:flex;justify-content:center;align-items:center;gap:18px;margin:24px auto 0;font-family:"Cormorant Garamond",serif}
+.date .d{font-size:54px;line-height:1;font-weight:600}
+.date .s{border-block:1px solid var(--gold);padding:6px 4px;font-size:17px;min-width:96px}
+</style>
+<header class="hero">
+  <svg class="garland" viewBox="0 0 600 220" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+    <defs>
+      <radialGradient id="pe" cx="45%" cy="40%"><stop offset="0" stop-color="#fbe3dc"/><stop offset=".6" stop-color="var(--rose)"/><stop offset="1" stop-color="#c7877b"/></radialGradient>
+      <radialGradient id="pw" cx="45%" cy="40%"><stop offset="0" stop-color="#fffdf8"/><stop offset=".7" stop-color="#f1e7da"/><stop offset="1" stop-color="#d9c8b2"/></radialGradient>
+      <g id="leaf"><path d="M0 0c8-10 24-12 34-4-10 9-26 10-34 4z" fill="var(--euc)" opacity=".85"/></g>
+      <g id="dot"><circle r="13" fill="var(--euc)" opacity=".35"/><circle r="13" fill="none" stroke="var(--euc)" stroke-width="1" opacity=".5"/></g>
+      <g id="flower"><circle r="34" fill="url(#pe)"/><circle r="24" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2"/><circle r="15" fill="none" stroke="#c7877b" stroke-opacity=".6" stroke-width="2"/><circle r="6" fill="#c7877b" opacity=".7"/></g>
+      <g id="flowerW"><circle r="28" fill="url(#pw)"/><circle r="18" fill="none" stroke="#d9c8b2" stroke-width="2"/><circle r="8" fill="var(--gold)" opacity=".55"/></g>
+    </defs>
+    <path d="M-20 40C120 110 220 20 300 70S480 120 620 30" fill="none" stroke="var(--euc)" stroke-width="2" opacity=".5"/>
+    <use href="#leaf" transform="translate(40 52) rotate(20)"/><use href="#leaf" transform="translate(90 80) rotate(-30)"/>
+    <use href="#leaf" transform="translate(150 86) rotate(15)"/><use href="#leaf" transform="translate(240 50) rotate(-20)"/>
+    <use href="#leaf" transform="translate(330 86) rotate(30)"/><use href="#leaf" transform="translate(400 96) rotate(-15)"/>
+    <use href="#leaf" transform="translate(470 80) rotate(25)"/><use href="#leaf" transform="translate(540 50) rotate(-35)"/>
+    <use href="#leaf" transform="translate(200 72) rotate(160)"/><use href="#leaf" transform="translate(360 100) rotate(200)"/>
+    <use href="#dot" transform="translate(120 30)"/><use href="#dot" transform="translate(500 110)"/><use href="#dot" transform="translate(270 108)"/>
+    <use href="#flower" transform="translate(70 70)"/><use href="#flowerW" transform="translate(185 82) scale(.9)"/>
+    <use href="#flower" transform="translate(300 60) scale(1.15)"/><use href="#flowerW" transform="translate(420 90)"/>
+    <use href="#flower" transform="translate(530 64) scale(.95)"/>
+  </svg>
+  <div class="wrap rv">
+    <p class="what">¡Nos casamos!</p>
+    <img class="art" src="novios.webp" alt="Ilustración de Cata y Pato en bicicleta con un bebé en el canasto y un perrito corriendo al lado">
+    <h1 class="names">Cata &amp; Pato</h1>
+    <p class="msg">Queremos compartir este día tan especial contigo. Te esperamos para celebrar juntos.</p>
+    <div class="date"><div class="s">Lunes</div><div class="d">22</div><div class="s">Febrero<br>2027</div></div>
+  </div>
+</header>
+
+<style>
+.place{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 22px;margin:0 0 18px}
+.place .t{font:600 30px/1 "Cormorant Garamond",serif;color:var(--gold);white-space:nowrap;margin:2px 0 10px}
+.place h3{font:500 15px Jost,sans-serif;margin:0 0 4px;color:var(--euc)}
+.place .sub{font:italic 400 18px "Cormorant Garamond",serif;color:var(--soft);margin:-4px 0 10px}
+.place p{margin:0 0 16px}
+</style>
+<main class="wrap">
+<section class="sec">
+  <h2>¿Dónde y cuándo?</h2>
+  <div class="place">
+    <h3>Matrimonio civil</h3>
+    <div class="t">10:00 hrs</div>
+    <div class="sub">Manifestación y ceremonia</div>
+    <p><strong>Registro Civil de Peñalolén</strong><br>Avda. Grecia N° 8735, Edificio Consistorial</p>
+    <a class="btn" href="https://maps.app.goo.gl/r1Fzd6KjFzDqrHLx5" target="_blank" rel="noopener">Ver en el mapa</a>
+  </div>
+  <div class="place">
+    <h3>Brunch</h3>
+    <div class="t">12:00 hrs</div>
+    <div class="sub">¡A seguir celebrando!</div>
+    <p><strong>Castillo Forestal</strong><br>Av. Cardenal José María Caro 390, Santiago</p>
+    <a class="btn" href="https://maps.app.goo.gl/cadBZsQybyceHxyy9" target="_blank" rel="noopener">Ver en el mapa</a>
+  </div>
+</section>
+</main>
+
+<style>
+footer{padding:0}
+.bye{font:400 clamp(40px,11vw,58px)/1.1 "Pinyon Script",cursive;color:var(--euc);margin:0 0 6px}
+.mono{display:block;width:84px;height:auto;margin:6px auto 0}
+footer svg{display:block;width:100%;height:150px;transform:scaleY(-1)}
+</style>
+<footer>
+  <p class="bye">¡Te esperamos!</p>
+  <img class="mono" src="monograma.webp" alt="Monograma C P">
+  <svg viewBox="0 0 600 150" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+    <path d="M-20 30C140 90 260 10 340 50S500 90 620 20" fill="none" stroke="var(--euc)" stroke-width="2" opacity=".5"/>
+    <use href="#leaf" transform="translate(60 44) rotate(20)"/><use href="#leaf" transform="translate(170 60) rotate(-25)"/>
+    <use href="#leaf" transform="translate(420 72) rotate(30)"/><use href="#leaf" transform="translate(520 40) rotate(-20)"/>
+    <use href="#dot" transform="translate(250 40)"/><use href="#dot" transform="translate(470 80)"/>
+    <use href="#flowerW" transform="translate(110 52) scale(.8)"/><use href="#flower" transform="translate(320 46)"/>
+    <use href="#flowerW" transform="translate(560 40) scale(.85)"/>
+  </svg>
+</footer>
+</body>
+</html>
